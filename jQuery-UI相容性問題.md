@@ -24,7 +24,7 @@ Ezra需要使用jQuery和jQuery UI，如果你的網站已經使用了jQuery和j
 </script>
 ```
 
-如果您的網站沒有Query，也沒有jQuery UI，請使用以下代碼：
+如果您的網站沒有jQuery，也沒有jQuery UI，請使用以下代碼：
 ```
 <!--以下只有在沒有jQuery的情況下才需要-->
 <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ="
